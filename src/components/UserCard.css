@@ -1,0 +1,151 @@
+/**
+ * UserCard Component Styles
+ */
+
+.user-card {
+  background-color: var(--bg-white);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  border: 1px solid var(--border-color);
+}
+
+.user-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--primary-light);
+}
+
+/* User Header */
+.user-header {
+  display: flex;
+  gap: 15px;
+  padding: 20px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  align-items: center;
+}
+
+.user-avatar {
+  width: 50px;
+  height: 50px;
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 1.2rem;
+  flex-shrink: 0;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+.user-info-header {
+  flex: 1;
+}
+
+.user-info-header h3 {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.user-username {
+  margin: 2px 0 0 0;
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+/* User Details */
+.user-details {
+  padding: 20px;
+  flex: 1;
+}
+
+.detail-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 12px;
+  align-items: flex-start;
+}
+
+.detail-row:last-child {
+  margin-bottom: 0;
+}
+
+.detail-label {
+  font-weight: 600;
+  min-width: 90px;
+  color: var(--text-secondary);
+  flex-shrink: 0;
+}
+
+.detail-value {
+  color: var(--primary-color);
+  word-break: break-word;
+  
+  &:hover {
+    text-decoration: underline;
+    color: var(--primary-dark);
+  }
+}
+
+.detail-value[href^="tel:"],
+.detail-value[href^="mailto:"] {
+  cursor: pointer;
+}
+
+/* User Footer */
+.user-footer {
+  padding: 15px 20px;
+  background-color: var(--bg-light);
+  border-top: 1px solid var(--border-color);
+}
+
+.geo-info {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .user-card {
+    border-radius: 8px;
+  }
+
+  .user-header {
+    padding: 15px;
+    gap: 12px;
+  }
+
+  .user-avatar {
+    width: 45px;
+    height: 45px;
+    font-size: 1rem;
+  }
+
+  .user-info-header h3 {
+    font-size: 1rem;
+  }
+
+  .user-details {
+    padding: 15px;
+  }
+
+  .detail-row {
+    margin-bottom: 10px;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .detail-label {
+    min-width: auto;
+  }
+}
